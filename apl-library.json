@@ -1,0 +1,20 @@
+{
+  "name": "cwl_utils",
+  "package": "cwl-utils",
+  "version": "1.0.0",
+  "title": "مكتبة cwl_utils — مكتبة cwl_utils للغة APL للغة APL",
+  "description": "مكتبة cwl_utils للغة APL. كلمات عربية للغة APL تلف حزمة cwl_utils.",
+  "entry": "cwl_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cwl-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cwl_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cwl_utils"
+}
